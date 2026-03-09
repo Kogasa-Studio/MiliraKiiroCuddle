@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>MiliraKiiroCuddle</name>
+	<author>KogasaStudio</author>
+	<modVersion>2.6</modVersion>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>Make every pawns can cuddle Kiiroes.</description>
+	<packageId>KogasaStudio.MiliraKiiroCuddle</packageId>
+	<modIconPath IgnoreIfNoMatchingField="True">MiliraKiiroCuddle/Mod_Icon</modIconPath>
+	<modDependencies>
+		<li>
+			<packageId>Ancot.KiiroRace</packageId>
+			<displayName>Kiiro Race</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2988200143</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>	
+		<li>Ancot.MiliraRace</li>
+		<li>Ancot.KiiroRace</li>
+	</loadAfter>
+
+</ModMetaData>

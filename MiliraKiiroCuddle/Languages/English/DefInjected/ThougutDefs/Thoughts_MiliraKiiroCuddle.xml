@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<CuddledKiiro.stage.0.label>Cuddled a Kiiro</CuddledKiiro.stage.0.label>
+	<CuddledKiiro.stage.0.description>Soft ears and a fluffy face made my day.</CuddledKiiro.stage.0.description>
+	<CuddledKiiro.stage.1.label>Cuddled Kiiro Twice</CuddledKiiro.stage.1.label>
+	<CuddledKiiro.stage.1.description>Hehe, I get to pet the tail too now.</CuddledKiiro.stage.1.description>
+	<CuddledKiiro.stage.2.label>Cuddled Kiiro Many Times</CuddledKiiro.stage.2.label>
+	<CuddledKiiro.stage.2.description>How long will the RimWorld be ruled by such cute creatures?</CuddledKiiro.stage.2.description>
+	<CuddledKiiro.stage.3.label>Cuddled a Ton of Kiiro</CuddledKiiro.stage.3.label>
+	<CuddledKiiro.stage.3.description>I'm on cloud nine (literally)!</CuddledKiiro.stage.3.description>
+
+	<CuddledByMilira.stage.0.label>Was Cuddled</CuddledByMilira.stage.0.label>
+	<CuddledByMilira.stage.0.description>Someone scratched my chin... Alright, it was nice.</CuddledByMilira.stage.0.description>
+	<CuddledByMilira.stage.1.label>Was Cuddled Twice</CuddledByMilira.stage.1.label>
+	<CuddledByMilira.stage.1.description>It's kind of nice being liked this much~</CuddledByMilira.stage.1.description>
+	<CuddledByMilira.stage.2.label>Was Cuddled Many Times</CuddledByMilira.stage.2.label>
+	<CuddledByMilira.stage.2.description>My belly, my belly too! And the base of my tail...!</CuddledByMilira.stage.2.description>
+	<CuddledByMilira.stage.3.label>Was Cuddled Until Lethargic</CuddledByMilira.stage.3.label>
+	<CuddledByMilira.stage.3.description>Purrrrrrrrrr...</CuddledByMilira.stage.3.description>
+	
+	<CuddledKiiro_Social.stages.0.label>Cuddled Kiiro</CuddledKiiro_Social.stages.0.label>
+	<CuddledByMilira_Social.stages.0.label>Was cuddled by this Milira</CuddledByMilira_Social.stages.0.label>
+	<CuddledByKiiro_Social.stages.0.label>Cuddled with my kin</CuddledByKiiro_Social.stages.0.label>
+	<CuddledByOtherRace_Social.stages.0.label>Was cuddled by this kind one</CuddledByOtherRace_Social.stages.0.label>
+
+</LanguageData>

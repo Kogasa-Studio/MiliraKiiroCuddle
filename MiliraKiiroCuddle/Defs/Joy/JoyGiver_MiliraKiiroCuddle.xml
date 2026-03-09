@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	
+	<JoyKindDef>
+		<defName>JoyKind_KiiroCuddle</defName>
+		<label>吸绮罗</label>
+	</JoyKindDef>
+	
+	<JoyGiverDef>
+		<defName>JoyGiver_MiliraKiiroCuddle</defName>
+		<giverClass>MiliraKiiroCuddle.JoyGiver_CuddleKiiro</giverClass>
+		<baseChance>2.5</baseChance>
+		<jobDef>Job_KiiroCuddle</jobDef>
+		<joyKind>JoyKind_KiiroCuddle</joyKind>
+	</JoyGiverDef>
+	
+</Defs>

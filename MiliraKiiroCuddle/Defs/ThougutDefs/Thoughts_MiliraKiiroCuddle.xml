@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThoughtDef>
+		<defName>CuddledKiiro</defName>
+		<durationDays>1</durationDays>
+		<thoughtClass>Thought_Memory</thoughtClass>
+		<stackLimit>1</stackLimit>
+		<stackedEffectMultiplier>1</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>吸了绮罗</label>
+				<description>软软的耳朵和脸蛋令人心情愉悦。</description>
+				<baseMoodEffect>8</baseMoodEffect>
+			</li>
+			<li>
+				<label>吸了两次绮罗</label>
+				<description>桀桀桀，尾巴我也要摸呀。</description>
+				<baseMoodEffect>16</baseMoodEffect>
+			</li>
+			<li>
+				<label>吸了好多次绮罗</label>
+				<description>边缘世界还要被这种萌物统治多久？</description>
+				<baseMoodEffect>24</baseMoodEffect>
+			</li>
+			<li>
+				<label>吸了一大堆绮罗</label>
+				<description>我人都要飞起来了（物理）</description>
+				<baseMoodEffect>32</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>CuddledByMilira</defName>
+		<durationDays>1</durationDays>
+		<thoughtClass>Thought_Memory</thoughtClass>
+		<stackLimit>1</stackLimit>
+		<stackedEffectMultiplier>1</stackedEffectMultiplier>
+		<stages>
+			<li>
+				<label>被吸了</label>
+				<description>有人挠我的下巴...好吧，还不错。</description>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+			<li>
+				<label>被吸了两次</label>
+				<description>被这么喜欢有点开心呢~</description>
+				<baseMoodEffect>10</baseMoodEffect>
+			</li>
+			<li>
+				<label>被吸了好多次</label>
+				<description>肚皮，肚皮也可以！还有尾巴根...！</description>
+				<baseMoodEffect>15</baseMoodEffect>
+			</li>
+			<li>
+				<label>被吸到不想动弹</label>
+				<description>呼噜噜噜噜噜噜...</description>
+				<baseMoodEffect>20</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>CuddledKiiro_Social</defName>
+		<thoughtClass>Thought_MemorySocialCumulative</thoughtClass>
+		<stackLimit>300</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<maxCumulatedOpinionOffset>30</maxCumulatedOpinionOffset>
+		<stackedEffectMultiplier>0.9</stackedEffectMultiplier>
+		<developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+		<socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+		<stages>
+			<li>
+				<label>吸了绮罗</label>
+				<baseOpinionOffset>10</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>CuddledByMilira_Social</defName>
+		<thoughtClass>Thought_MemorySocialCumulative</thoughtClass>
+		<stackLimit>300</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<maxCumulatedOpinionOffset>60</maxCumulatedOpinionOffset>
+		<stackedEffectMultiplier>0.9</stackedEffectMultiplier>
+		<developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+		<socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+		<stages>
+			<li>
+				<label>被米莉拉吸了</label>
+				<baseOpinionOffset>15</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>CuddledByKiiro_Social</defName>
+		<thoughtClass>Thought_MemorySocialCumulative</thoughtClass>
+		<stackLimit>300</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<maxCumulatedOpinionOffset>100</maxCumulatedOpinionOffset>
+		<stackedEffectMultiplier>0.9</stackedEffectMultiplier>
+		<developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+		<socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+		<stages>
+			<li>
+				<label>与同族亲昵</label>
+				<baseOpinionOffset>20</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+	<ThoughtDef>
+		<defName>CuddledByOtherRace_Social</defName>
+		<thoughtClass>Thought_MemorySocialCumulative</thoughtClass>
+		<stackLimit>300</stackLimit>
+		<stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+		<maxCumulatedOpinionOffset>30</maxCumulatedOpinionOffset>
+		<stackedEffectMultiplier>0.9</stackedEffectMultiplier>
+		<developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+		<socialTargetDevelopmentalStageFilter>Baby, Child, Adult</socialTargetDevelopmentalStageFilter>
+		<stages>
+			<li>
+				<label>被吸了</label>
+				<baseOpinionOffset>10</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<Interaction_KiiroCuddle.label>綺羅を吸う</Interaction_KiiroCuddle.label>
+	<Interaction_KiiroCuddle_Ratkin.label>綺羅を吸う</Interaction_KiiroCuddle_Ratkin.label>
+	<Interaction_KiiroCuddle_MoeLotl.label>綺羅を吸う</Interaction_KiiroCuddle_MoeLotl.label>
+	<Interaction_KiiroCuddle_Kiiro.label>綺羅を吸う</Interaction_KiiroCuddle_Kiiro.label>
+	<Interaction_KiiroCuddle_Cinder.label>綺羅を吸う</Interaction_KiiroCuddle_Cinder.label>
+	<Interaction_KiiroCuddle_Bunny.label>綺羅を吸う</Interaction_KiiroCuddle_Bunny.label>
+	<Interaction_KiiroCuddle_Common.label>綺羅を吸う</Interaction_KiiroCuddle_Common.label>
+
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の鼻先を軽くつんつんした。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の頭を撫でると、彼女の耳が気持ちよさそうにピクピクと動いた。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の耳を撫でまわすと、[RECIPIENT_nameDef]はくすぐったそうに笑い声をあげた。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef]は羽翼で[RECIPIENT_nameDef]を温かく包み込んだ。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の顎の下を撫でると、ゴロゴロと喉を鳴らした。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef]は自分の羽で作った猫じゃらしで[RECIPIENT_nameDef]を翻弄し、あちこち走り回らせた。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.5>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.6>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]を強く抱きしめ、その匂いを深く吸い込んだ。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.6>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.7>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の腕の中で数分間微睡んだ。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.7>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.8>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]と寄り添い合った。</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.8>
+
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]は自分のネズミ耳を[RECIPIENT_nameDef]の胸に当て、彼女の鼓動に耳を澄ませた。</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の背中に飛び乗ると、[RECIPIENT_nameDef]は[INITIATOR_nameDef]を背負ったままくるくると回った。</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の太ももに熱烈な抱きつきをお見舞いした。</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]に新鮮な花束を贈った。[RECIPIENT_nameDef]が花の香りを吸い込む傍らで、[INITIATOR_nameDef]は[RECIPIENT_nameDef]から漂うお日様の匂いを吸い込んだ。</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef]はネズミ尻尾を[RECIPIENT_nameDef]の猫尻尾に絡ませ、可愛らしい二重らせんを作った。</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の懐に隠れた。これでもう誰も[INITIATOR_nameDef]を見つけられない！</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の頬をつねったが、逆に[RECIPIENT_nameDef]からもつねり返された。</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]のために「綺羅の詩」を詠み、[RECIPIENT_nameDef]は大きなハグでそれに応えた。</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]が好奇心で[RECIPIENT_nameDef]のアホ毛を引っ張ると、[RECIPIENT_nameDef]にエラを摘ままれてしまった。</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.3>r_logentry->[RECIPIENT_nameDef]の猫尻尾が[INITIATOR_nameDef]のツルツルした大きな尻尾に巻き付き、まるでアイスクリームのようになった。</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]に拱手（お辞儀）をし、彼女が戸惑っている隙に脇の下をくすぐる奇襲を仕掛けた。</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]に桃を贈り、[RECIPIENT_nameDef]は（紙で作った）李を返した。</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]は寄り添いながら日向ぼっこをした。</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]は地面でじゃれ合い、舞い上がった毛が温かな光を反射している。</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]の尻尾が絡まり合い、ハートの形を作った。</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の上に乗っかってうたた寝をした。</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]はお互いの毛繕いをした。</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]は固く抱き合った。これ以上に微笑ましい光景は世界に他にないだろう。</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]の触手が[RECIPIENT_nameDef]にそっと触れ、彼女に独特の温もりを感じさせた。</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の耳の裏を撫でると、[RECIPIENT_nameDef]は好奇心から[INITIATOR_nameDef]の不定形な「耳」をいじり始めた。</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]に膝枕をして耳掃除をしてあげると、[RECIPIENT_nameDef]の尻尾はあまりの心地よさにピンと跳ね上がった。</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]はそれぞれの種族の古き物語を語り合い、最後は抱きしめ合った。</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef]の背後にある触手の一本が突然[RECIPIENT_nameDef]の尻尾の動きを真似し始め、[RECIPIENT_nameDef]は思わず吹き出した。</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]は頬を寄せ合い、他愛もない世間話をした。</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]は鼻をヒクヒクさせながら、[RECIPIENT_nameDef]のあちこちの匂いを嗅いだ。</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の耳を優しく摘まむと、[RECIPIENT_nameDef]に鼻をツンとされた。</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]の長い耳が[RECIPIENT_nameDef]の前で揺れると、[RECIPIENT_nameDef]は勢いよくそれに飛びついた。</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の耳元で内緒話をすると、[RECIPIENT_nameDef]の顔は首元まで真っ赤になった。</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef]と[RECIPIENT_nameDef]はお互いに体をぶつけ合いながら、楽しそうに散歩した。</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の猫尻尾を食むと、[RECIPIENT_nameDef]も負けじと[INITIATOR_nameDef]のウサギ尻尾を口に含んだ。</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]が[RECIPIENT_nameDef]の头を撫でると、彼女の耳が気持ちよさそうにピクピクと動いた。</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef]は[RECIPIENT_nameDef]の顎の下を撫でようとしたが、恥ずかしがって手を払いのけられた。</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]は猫じゃらしで[RECIPIENT_nameDef]を翻弄し、あちこち走り回らせた。</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef]はレーザーポインターを使い、[RECIPIENT_nameDef]をあちこち飛び跳ねさせた。</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.3>
+</LanguageData>

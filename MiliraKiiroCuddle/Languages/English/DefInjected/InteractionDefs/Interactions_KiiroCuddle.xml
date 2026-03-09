@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<Interaction_KiiroCuddle.label>Cuddle Kiiro</Interaction_KiiroCuddle.label>
+	<Interaction_KiiroCuddle_Ratkin.label>Cuddle Kiiro</Interaction_KiiroCuddle_Ratkin.label>
+	<Interaction_KiiroCuddle_MoeLotl.label>Cuddle Kiiro</Interaction_KiiroCuddle_MoeLotl.label>
+	<Interaction_KiiroCuddle_Kiiro.label>Cuddle Kiiro</Interaction_KiiroCuddle_Kiiro.label>
+	<Interaction_KiiroCuddle_Cinder.label>Cuddle Kiiro</Interaction_KiiroCuddle_Cinder.label>
+	<Interaction_KiiroCuddle_Bunny.label>Cuddle Kiiro</Interaction_KiiroCuddle_Bunny.label>
+	<Interaction_KiiroCuddle_Common.label>Cuddle Kiiro</Interaction_KiiroCuddle_Common.label>
+
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] gently pokes [RECIPIENT_nameDef]'s nose.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] petted [RECIPIENT_nameDef]'s head, making her ears twitch with comfort.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef] stroked [RECIPIENT_nameDef]'s ears, making [RECIPIENT_nameDef] giggle.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef] wrapped [RECIPIENT_nameDef] in warm wings.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef] scratched [RECIPIENT_nameDef]'s chin, and she purred contently.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] with a feather wand, making her dart around.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.5>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.6>r_logentry->[INITIATOR_nameDef] hugged [RECIPIENT_nameDef] tightly and takes a deep, satisfying breath of her scent.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.6>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.7>r_logentry->[INITIATOR_nameDef] napped in [RECIPIENT_nameDef]'s arms for a few minutes.</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.7>
+	<Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.8>r_logentry->[INITIATOR_nameDef] snuggled up close with [RECIPIENT_nameDef].</Interaction_KiiroCuddle.logRulesInitiator.rulesStrings.8>
+
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] pressed [INITIATOR_possessive] rat ears against [RECIPIENT_nameDef]'s chest to listen to her heartbeat.</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] climbed onto [RECIPIENT_nameDef]'s back, and [RECIPIENT_nameDef] carried [INITIATOR_objective] around in circles.</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef]'s thigh a warm, enthusiastic hug.</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef] presented [RECIPIENT_nameDef] with a bouquet of fresh flowers. While [RECIPIENT_nameDef] inhales the floral fragrance, [INITIATOR_nameDef] deeply breathed in the scent of sunshine from [RECIPIENT_nameDef].</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef] entwined [INITIATOR_possessive] rat tail with [RECIPIENT_nameDef]'s cat tail, forming a cute double helix.</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef] hid in [RECIPIENT_nameDef]'s embrace, where no one else can find [INITIATOR_objective]!</Interaction_KiiroCuddle_Ratkin.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] pinched [RECIPIENT_nameDef]'s cheeks, only to have [RECIPIENT_nameDef] pinched back in return.</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] recited an ode titled "Ode to Kiiro" for [RECIPIENT_nameDef], who responded with a giant hug.</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef] curiously pulled at [RECIPIENT_nameDef]'s stubborn cowlick, and [RECIPIENT_nameDef] retaliated by squeezing [INITIATOR_nameDef]'s gills.</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.3>r_logentry->[RECIPIENT_nameDef]'s cat tail wrapped around [INITIATOR_nameDef]'s slippery big tail, looking just like an ice cream cone.</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef] bowed politely to [RECIPIENT_nameDef] and then launched a sneak attack on her armpits while she was confused.</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef] gifted [RECIPIENT_nameDef] a peach, and [RECIPIENT_nameDef] returned a plum made of folded paper.</Interaction_KiiroCuddle_MoeLotl.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] snuggled together while sunbathing.</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] frolicked on the ground, their flying fur reflecting the warm light.</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] entwined their tails, forming a heart shape.</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef] took a quick nap lying on top of [RECIPIENT_nameDef].</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] groomed each other's fur.</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] hugged each other tightly. There is no scene in the world more heartwarming than this.</Interaction_KiiroCuddle_Kiiro.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef]'s tentacles pressed gently against [RECIPIENT_nameDef], giving her a unique sense of warmth.</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] stroked the back of [RECIPIENT_nameDef]'s ears, while [RECIPIENT_nameDef] curiously fiddled with [INITIATOR_nameDef]'s amorphous "ears".</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a lap pillow and cleaned her ears, making [RECIPIENT_nameDef]'s tail perk up with joy.</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] shared ancient stories of their respective races before embracing each other.</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.4>r_logentry->One of the tentacles behind [INITIATOR_nameDef] suddenly started mimicking the wagging of [RECIPIENT_nameDef]'s tail, making [RECIPIENT_nameDef] burst into laughter.</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] pressed their cheeks together while sharing everyday chatter.</Interaction_KiiroCuddle_Cinder.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] sniffed all over [RECIPIENT_nameDef] with a twitching little nose.</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] gently pinched [RECIPIENT_nameDef]'s ears, only to have [RECIPIENT_nameDef] tap [INITIATOR_possessive] nose.</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef]'s long ears dangled in front of [RECIPIENT_nameDef], who suddenly pounced on them.</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef] whispered secrets into [RECIPIENT_nameDef]'s ear, making [RECIPIENT_nameDef]'s face turn bright red down to her neck.</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.3>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.4>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] took a walk together, playfully nudging each other.</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.4>
+	<Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.5>r_logentry->[INITIATOR_nameDef] nibbled on [RECIPIENT_nameDef]'s cat tail; not to be outdone, [RECIPIENT_nameDef] took [INITIATOR_nameDef]'s bunny tail into her mouth.</Interaction_KiiroCuddle_Bunny.logRulesInitiator.rulesStrings.5>
+
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.0>r_logentry->[INITIATOR_nameDef] petted [RECIPIENT_nameDef]'s head, making her ears twitch with comfort.</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.0>
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.1>r_logentry->[INITIATOR_nameDef] attempted to scratch [RECIPIENT_nameDef]'s chin, but was shyly swatted away.</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.1>
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.2>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] with a feather wand, making her dart around.</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.2>
+	<Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.3>r_logentry->[INITIATOR_nameDef] used a laser pointer to make [RECIPIENT_nameDef] jump and pounce all over.</Interaction_KiiroCuddle_Common.logRulesInitiator.rulesStrings.3>
+</LanguageData>

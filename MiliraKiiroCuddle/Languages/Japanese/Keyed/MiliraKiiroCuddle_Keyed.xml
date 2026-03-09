@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <MiliraKiiroCuddle.Mod>綺羅を吸う</MiliraKiiroCuddle.Mod>
+    <MiliraKiiroCuddle.Settings.MaxCuddleDistance>最大距離: </MiliraKiiroCuddle.Settings.MaxCuddleDistance>
+    <MiliraKiiroCuddle.Settings.MaxCuddleDistance.Tooltip>実行時にターゲットを指定する際の最大距離。これ以上離れている綺羅は対象になりません。デフォルトは50です。</MiliraKiiroCuddle.Settings.MaxCuddleDistance.Tooltip>
+    <MiliraKiiroCuddle.Settings.MoodGainKiiro>綺羅の心情増加量: </MiliraKiiroCuddle.Settings.MoodGainKiiro>
+    <MiliraKiiroCuddle.Settings.MoodGainKiiro.Tooltip>吸われた側の綺羅が得る心情値。デフォルトは5です。</MiliraKiiroCuddle.Settings.MoodGainKiiro.Tooltip>
+    <MiliraKiiroCuddle.Settings.MoodGainMilira>ミリラの心情増加量: </MiliraKiiroCuddle.Settings.MoodGainMilira>
+    <MiliraKiiroCuddle.Settings.MoodGainMilira.Tooltip>吸う側のミリラが得る心情値。デフォルトは8です。</MiliraKiiroCuddle.Settings.MoodGainMilira.Tooltip>
+    <MiliraKiiroCuddle.Settings.MaxJoyGain>一回あたりの最大娯楽増加量（%）: </MiliraKiiroCuddle.Settings.MaxJoyGain>
+    <MiliraKiiroCuddle.Settings.MaxJoyGain.Tooltip>一回のインタラクションで上昇する娯楽ゲージの量。デフォルトは10%です。</MiliraKiiroCuddle.Settings.MaxJoyGain.Tooltip>
+    <MiliraKiiroCuddle.Settings.DisableRaceLimit>種族制限を解除する。注意！テキストの不一致により没入感が損なわれる可能性があります。</MiliraKiiroCuddle.Settings.DisableRaceLimit>
+	<MiliraKiiroCuddle.Settings.CuddlingChance>綺羅を吸う優先度: </MiliraKiiroCuddle.Settings.CuddlingChance>
+	<MiliraKiiroCuddle.Settings.CuddlingChance.Tooltip>他の娯楽活動と比較した際の、綺羅を吸う行動の優先度です。デフォルトは2.5です。</MiliraKiiroCuddle.Settings.CuddlingChance.Tooltip>
+</LanguageData>

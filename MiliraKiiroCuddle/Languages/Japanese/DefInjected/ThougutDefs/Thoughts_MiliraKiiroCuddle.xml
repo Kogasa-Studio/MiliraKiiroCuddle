@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <CuddledKiiro.stages.0.label>綺羅を吸った</CuddledKiiro.stages.0.label>
+  <CuddledKiiro.stages.0.description>柔らかい耳と頬に癒やされた。</CuddledKiiro.stages.0.description>
+  <CuddledKiiro.stages.1.label>二回綺羅を吸った</CuddledKiiro.stages.1.label>
+  <CuddledKiiro.stages.1.description>ぐふふ、尻尾も触らせてもらうよ。</CuddledKiiro.stages.1.description>
+  <CuddledKiiro.stages.2.label>何度も綺羅を吸った</CuddledKiiro.stages.2.label>
+  <CuddledKiiro.stages.2.description>辺境の世界はいつまでこの可愛い生き物に支配されるのだろうか？</CuddledKiiro.stages.2.description>
+  <CuddledKiiro.stages.3.label>たくさんの綺羅を吸った</CuddledKiiro.stages.3.label>
+  <CuddledKiiro.stages.3.description>天にも昇る心地だ（物理的に）。</CuddledKiiro.stages.3.description>
+
+  <CuddledByMilira.stages.0.label>吸われた</CuddledByMilira.stages.0.label>
+  <CuddledByMilira.stages.0.description>だれかに顎の下を撫でられた…まあ、悪くない。</CuddledByMilira.stages.0.description>
+  <CuddledByMilira.stages.1.label>二回吸われた</CuddledByMilira.stages.1.label>
+  <CuddledByMilira.stages.1.description>こんなに好かれて、ちょっと嬉しいかも。</CuddledByMilira.stages.1.description>
+  <CuddledByMilira.stages.2.label>何度も吸われた</CuddledByMilira.stages.2.label>
+  <CuddledByMilira.stages.2.description>お腹、お腹もいいよ！それと尻尾の付け根も…！</CuddledByMilira.stages.2.description>
+  <CuddledByMilira.stages.3.label>動けなくなるまで吸われた</CuddledByMilira.stages.3.label>
+  <CuddledByMilira.stages.3.description>ゴロゴロゴロゴロ……。</CuddledByMilira.stages.3.description>
+
+  <CuddledKiiro_Social.stages.0.label>綺羅を吸った</CuddledKiiro_Social.stages.0.label>
+  <CuddledByMilira_Social.stages.0.label>このミリラに吸われた</CuddledByMilira_Social.stages.0.label>
+	<CuddledByKiiro_Social.stages.0.label>同族と親密した</CuddledByKiiro_Social.stages.0.label>
+	<CuddledByOtherRace_Social.stages.0.label>この人に吸われた</CuddledByOtherRace_Social.stages.0.label>
+
+</LanguageData>

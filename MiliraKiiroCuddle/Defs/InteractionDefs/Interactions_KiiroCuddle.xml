@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByMilira_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 轻轻戳 [RECIPIENT_nameDef] 的鼻头。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 抚摸 [RECIPIENT_nameDef] 的头顶，她的耳朵由于舒服而抖动。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 抚摸 [RECIPIENT_nameDef] 的耳朵，痒得 [RECIPIENT_nameDef] 直发笑。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 用羽翼温暖地搂住了 [RECIPIENT_nameDef] 。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 挠了 [RECIPIENT_nameDef] 的下巴，呼噜呼噜。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 用自己的羽毛做的逗猫棒把 [RECIPIENT_nameDef] 逗得窜来窜去。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 抱紧 [RECIPIENT_nameDef] 并深深吸了一大口。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 在 [RECIPIENT_nameDef] 怀里睡了几分钟。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 与 [RECIPIENT_nameDef] 依偎在一起。</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle_Ratkin</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle_Ratkin</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByOtherRace_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 用自己的鼠耳贴在 [RECIPIENT_nameDef] 的胸口上听她的心跳。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 爬上 [RECIPIENT_nameDef] 的背。[RECIPIENT_nameDef] 背着 [INITIATOR_nameDef] 转了好几圈。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 给了 [RECIPIENT_nameDef] 的大腿一个热烈的拥抱。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 献给 [RECIPIENT_nameDef] 一大捧新鲜的花。[RECIPIENT_nameDef] 深吸花朵的馥郁，[INITIATOR_nameDef] 深吸 [RECIPIENT_nameDef] 身上的太阳味道。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 用鼠尾缠住 [RECIPIENT_nameDef] 的猫尾，构成一个可爱的双螺旋。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 藏进 [RECIPIENT_nameDef] 的怀里，别人谁也找不到 [INITIATOR_nameDef] 了！</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle_MoeLotl</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle_MoeLotl</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByOtherRace_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 捏了捏 [RECIPIENT_nameDef] 的脸蛋，被 [RECIPIENT_nameDef] 反手捏了回去。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 为 [RECIPIENT_nameDef] 作了一首《咏绮罗》，[RECIPIENT_nameDef] 回应以大大的拥抱。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 好奇地揪 [RECIPIENT_nameDef] 的犟种毛，被 [RECIPIENT_nameDef] 捏住了鳃。</li>
+				<li>r_logentry->[RECIPIENT_nameDef] 的猫尾缠在 [INITIATOR_nameDef] 滑溜溜的大尾巴上，活像一个冰淇淋。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 向 [RECIPIENT_nameDef] 作揖，趁她不知道如何应对之际偷袭她的胳肢窝。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 赠予 [RECIPIENT_nameDef] 桃子，[RECIPIENT_nameDef] 报以李子——纸折的。</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle_Kiiro</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle_Kiiro</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByKiiro_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] 依偎在一起晒太阳。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] 在地上嬉闹，飞起的猫毛反射着温暖的光。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] 的猫尾缠在一起，绕成一个心形。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 趴在 [RECIPIENT_nameDef] 身上打了个盹。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 与 [RECIPIENT_nameDef] 互相梳理毛发。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] 紧紧拥抱在一起。世界上再没有比这更温馨的画面了。</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle_Cinder</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle_Cinder</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByOtherRace_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 的触手轻贴在 [RECIPIENT_nameDef] 身上，使她感觉到别样的温暖。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 轻抚 [RECIPIENT_nameDef] 的耳背，[RECIPIENT_nameDef] 好奇地拨弄着 [INITIATOR_nameDef] 的无定形“耳朵”。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 给 [RECIPIENT_nameDef] 膝枕并掏耳朵，舒服得 [RECIPIENT_nameDef] 尾巴都翘上天了。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 与 [RECIPIENT_nameDef] 互相分享各自种族那古老的故事，结束后相拥在一起。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 背后的某条触手突然开始模拟 [RECIPIENT_nameDef] 尾巴晃动的样子，[RECIPIENT_nameDef] 扑哧一声笑了出来。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] 脸颊贴在一起，分享着家长里短。</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle_Bunny</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle_Bunny</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByOtherRace_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 在 [RECIPIENT_nameDef] 身上嗅来嗅去，小鼻子一抽一抽的。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 轻轻捏了 [RECIPIENT_nameDef] 的耳朵，被 [RECIPIENT_nameDef] 点了点鼻子。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 的长耳朵在 [RECIPIENT_nameDef] 面前晃来晃去，被 [RECIPIENT_nameDef] 一把扑住了。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 趴在 [RECIPIENT_nameDef] 耳边说悄悄话，[RECIPIENT_nameDef] 的脸红到了脖颈。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 和 [RECIPIENT_nameDef] 一起散步，你拱我一下我拱你一下。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 吮吸 [RECIPIENT_nameDef] 的猫尾，[RECIPIENT_nameDef] 不甘示弱地一口含住了 [INITIATOR_nameDef] 的兔子尾巴。</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+	<InteractionDef>
+		<defName>Interaction_KiiroCuddle_Common</defName>
+		<label>吸猫</label>
+		<workerClass>MiliraKiiroCuddle.InteractionWorker_KiiroCuddle_Common</workerClass>
+		<symbol>MiliraKiiroCuddle/Mod_Icon</symbol>
+		<initiatorXpGainSkill>Social</initiatorXpGainSkill>
+		<initiatorThought>CuddledKiiro_Social</initiatorThought>
+		<initiatorXpGainAmount>8</initiatorXpGainAmount>
+		<recipientThought>CuddledByOtherRace_Social</recipientThought>
+		<logRulesInitiator>
+			<rulesStrings>
+				<li>r_logentry->[INITIATOR_nameDef] 抚摸 [RECIPIENT_nameDef] 的头顶，她的耳朵由于舒服而抖动。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 试图挠 [RECIPIENT_nameDef] 的下巴，被害羞地拍开了。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 用一根逗猫棒把 [RECIPIENT_nameDef] 逗得窜来窜去。</li>
+				<li>r_logentry->[INITIATOR_nameDef] 用一根激光笔把 [RECIPIENT_nameDef] 逗得上蹿下跳。</li>
+			</rulesStrings>
+		</logRulesInitiator>
+	</InteractionDef>
+</Defs>

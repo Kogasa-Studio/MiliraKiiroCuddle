@@ -1,0 +1,21 @@
+<Defs>
+	
+	<SoundDef>
+		<defName>Sound_Kiiro_Random_Purr</defName>
+		<context>MapOnly</context>
+		<maxSimultaneous>1</maxSimultaneous>
+		<subSounds>
+			<li>
+				<grains>
+					<li Class="AudioGrain_Folder">
+						<clipPath>Kiiro_Purrs</clipPath>
+					</li>
+				</grains>
+				<volumeRange>20~20</volumeRange>
+				<pitchRange>0.9~1.1</pitchRange>
+				<distRange>10~30</distRange>
+			</li>
+		</subSounds>
+	</SoundDef>
+
+</Defs>

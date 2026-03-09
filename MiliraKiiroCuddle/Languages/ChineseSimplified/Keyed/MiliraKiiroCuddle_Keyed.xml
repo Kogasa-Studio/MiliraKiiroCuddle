@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MiliraKiiroCuddle.Mod>吸绮罗</MiliraKiiroCuddle.Mod>
+	<MiliraKiiroCuddle.Settings.MaxCuddleDistance>最大吸猫距离: </MiliraKiiroCuddle.Settings.MaxCuddleDistance>
+	<MiliraKiiroCuddle.Settings.MaxCuddleDistance.Tooltip>尝试吸猫时，距离大于这个数的绮罗不会被指定为吸猫目标。默认为50。</MiliraKiiroCuddle.Settings.MaxCuddleDistance.Tooltip>
+	<MiliraKiiroCuddle.Settings.MoodGainKiiro>绮罗被吸增加的心情: </MiliraKiiroCuddle.Settings.MoodGainKiiro>
+	<MiliraKiiroCuddle.Settings.MoodGainKiiro.Tooltip>每次绮罗被吸时，绮罗会获得的心情值。默认为5。</MiliraKiiroCuddle.Settings.MoodGainKiiro.Tooltip>
+	<MiliraKiiroCuddle.Settings.MoodGainMilira>米吸绮罗增加的心情: </MiliraKiiroCuddle.Settings.MoodGainMilira>
+	<MiliraKiiroCuddle.Settings.MoodGainMilira.Tooltip>每次米吸绮罗时，米会获得的心情值。默认为8。</MiliraKiiroCuddle.Settings.MoodGainMilira.Tooltip>
+	<MiliraKiiroCuddle.Settings.MaxJoyGain>单次吸绮罗增加的最多娱乐条（%）: </MiliraKiiroCuddle.Settings.MaxJoyGain>
+	<MiliraKiiroCuddle.Settings.MaxJoyGain.Tooltip>米吸绮罗或绮罗被米吸一次所增长的娱乐条。默认为10%。</MiliraKiiroCuddle.Settings.MaxJoyGain.Tooltip>
+	<MiliraKiiroCuddle.Settings.CuddlingChance>吸绮罗优先级: </MiliraKiiroCuddle.Settings.CuddlingChance>
+	<MiliraKiiroCuddle.Settings.CuddlingChance.Tooltip>吸绮罗相对于其它娱乐选项的优先级。默认为2.5</MiliraKiiroCuddle.Settings.CuddlingChance.Tooltip>
+	<MiliraKiiroCuddle.Settings.DisableRaceLimit>解除吸猫者种族限制。</MiliraKiiroCuddle.Settings.DisableRaceLimit>
+</LanguageData>

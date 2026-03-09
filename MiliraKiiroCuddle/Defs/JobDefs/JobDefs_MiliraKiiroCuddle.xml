@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<JobDef>
+		<defName>Job_KiiroCuddle</defName>
+		<driverClass>MiliraKiiroCuddle.JobDriverKiiroCuddle</driverClass>
+		<reportString>正在吸绮罗 TargetA.</reportString>
+		<joyDuration>300</joyDuration>
+		<joyKind>JoyKind_KiiroCuddle</joyKind>
+		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+	</JobDef>
+</Defs>

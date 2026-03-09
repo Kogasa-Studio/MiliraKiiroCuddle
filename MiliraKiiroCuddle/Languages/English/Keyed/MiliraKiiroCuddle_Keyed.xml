@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MiliraKiiroCuddle.Mod>Milira Kiiro Cuddle</MiliraKiiroCuddle.Mod>
+	<MiliraKiiroCuddle.Settings.MaxCuddleDistance>Max Cuddling Distance: </MiliraKiiroCuddle.Settings.MaxCuddleDistance>
+	<MiliraKiiroCuddle.Settings.MaxCuddleDistance.Tooltip>When a pawn try to cuddle a Kiiro, any Kiiro distanced further than this value won't be considered. Default: 50.</MiliraKiiroCuddle.Settings.MaxCuddleDistance.Tooltip>
+	<MiliraKiiroCuddle.Settings.MoodGainKiiro>Mood Gain For Kiiro Per Cuddle: </MiliraKiiroCuddle.Settings.MoodGainKiiro>
+	<MiliraKiiroCuddle.Settings.MoodGainKiiro.Tooltip>The mood bonus a Kiiro receives each time they are cuddled. Default: 5.</MiliraKiiroCuddle.Settings.MoodGainKiiro.Tooltip>
+	<MiliraKiiroCuddle.Settings.MoodGainMilira>Mood Gain For Milira Per Cuddle: </MiliraKiiroCuddle.Settings.MoodGainMilira>
+	<MiliraKiiroCuddle.Settings.MoodGainMilira.Tooltip>The mood bonus a Milira receives each time they cuddle a Kiiro. Default: 8.</MiliraKiiroCuddle.Settings.MoodGainMilira.Tooltip>
+	<MiliraKiiroCuddle.Settings.MaxJoyGain>Max Joy Gain Per Cuddle (%): </MiliraKiiroCuddle.Settings.MaxJoyGain>
+	<MiliraKiiroCuddle.Settings.MaxJoyGain.Tooltip>Joy bar increase for Milira cuddling Kiiro (or Kiiro being cuddled). Default: 10%.</MiliraKiiroCuddle.Settings.MaxJoyGain.Tooltip>
+	<MiliraKiiroCuddle.Settings.DisableRaceLimit>Disable Race Restrictions. Allow all pawns to initiate cuddling with Kiiro. May break immersion with mismatched interaction text!</MiliraKiiroCuddle.Settings.DisableRaceLimit>
+	<MiliraKiiroCuddle.Settings.CuddlingChance>Cuddling Priority: </MiliraKiiroCuddle.Settings.CuddlingChance>
+	<MiliraKiiroCuddle.Settings.CuddlingChance.Tooltip>The priority of cuddling Kiiro compared to other joy activities. Default: 2.5.</MiliraKiiroCuddle.Settings.CuddlingChance.Tooltip>
+</LanguageData>

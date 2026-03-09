@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\SoundDefs\\Sounds.xml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\Defs\\SoundDefs\\Sounds.xml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\3610069762\\1.6\\Defs\\Misc\\GodHand_Sounds.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\milirakiirocuddledefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|solutionrelative:milirakiirocuddledefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\kiirocuddlemodsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|solutionrelative:kiirocuddlemodsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\jobdriverkiirocuddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|solutionrelative:jobdriverkiirocuddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|d:\\@workspace\\rimworld\\milirakiirocuddle\\joygiver_cuddlekiiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{726AB165-0E9B-442A-A60F-0510E900E78E}|MiliraKiiroCuddle.csproj|solutionrelative:joygiver_cuddlekiiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\About\\About.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\About\\About.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\JobDefs\\JobDefs_MiliraKiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\Defs\\JobDefs\\JobDefs_MiliraKiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\3497673755\\1.6\\Defs\\PawnKindDef_Ratkin\\PawnKinds_Player.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\Joy\\JoyGiver_MiliraKiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\Defs\\Joy\\JoyGiver_MiliraKiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\ThougutDefs\\Thoughts_MiliraKiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\Defs\\ThougutDefs\\Thoughts_MiliraKiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\2988200143\\1.6\\Defs\\ThoughtDefs\\KiiroThoughts_MemorySocial.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\InteractionDefs\\Interactions_KiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\Defs\\InteractionDefs\\Interactions_KiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Languages\\English\\DefInjected\\InteractionDefs\\Interactions_KiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MiliraKiiroCuddle\\Languages\\English\\DefInjected\\InteractionDefs\\Interactions_KiiroCuddle.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\MiliraKiiroCuddle\\About\\About.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GodHand_Sounds.xml",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\3610069762\\1.6\\Defs\\Misc\\GodHand_Sounds.xml",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\3610069762\\1.6\\Defs\\Misc\\GodHand_Sounds.xml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-18T10:29:51.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sounds.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\SoundDefs\\Sounds.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\Defs\\SoundDefs\\Sounds.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\SoundDefs\\Sounds.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\Defs\\SoundDefs\\Sounds.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-18T09:58:16.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KiiroCuddleModSetting.cs",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\KiiroCuddleModSetting.cs",
+              "RelativeDocumentMoniker": "KiiroCuddleModSetting.cs",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\KiiroCuddleModSetting.cs",
+              "RelativeToolTip": "KiiroCuddleModSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T02:05:51.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JobDefs_MiliraKiiroCuddle.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\JobDefs\\JobDefs_MiliraKiiroCuddle.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\Defs\\JobDefs\\JobDefs_MiliraKiiroCuddle.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\JobDefs\\JobDefs_MiliraKiiroCuddle.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\Defs\\JobDefs\\JobDefs_MiliraKiiroCuddle.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-13T02:05:41.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JobDriverKiiroCuddle.cs",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\JobDriverKiiroCuddle.cs",
+              "RelativeDocumentMoniker": "JobDriverKiiroCuddle.cs",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\JobDriverKiiroCuddle.cs",
+              "RelativeToolTip": "JobDriverKiiroCuddle.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:27:43.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JoyGiver_CuddleKiiro.cs",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\JoyGiver_CuddleKiiro.cs",
+              "RelativeDocumentMoniker": "JoyGiver_CuddleKiiro.cs",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\JoyGiver_CuddleKiiro.cs",
+              "RelativeToolTip": "JoyGiver_CuddleKiiro.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T03:17:19.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "About.xml",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\MiliraKiiroCuddle\\About\\About.xml",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\MiliraKiiroCuddle\\About\\About.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T13:31:09.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MiliraKiiroCuddleDefOf.cs",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddleDefOf.cs",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddleDefOf.cs",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddleDefOf.cs",
+              "RelativeToolTip": "MiliraKiiroCuddleDefOf.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:20:07.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JoyGiver_MiliraKiiroCuddle.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\Joy\\JoyGiver_MiliraKiiroCuddle.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\Defs\\Joy\\JoyGiver_MiliraKiiroCuddle.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\Joy\\JoyGiver_MiliraKiiroCuddle.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\Defs\\Joy\\JoyGiver_MiliraKiiroCuddle.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T13:12:01.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PawnKinds_Player.xml",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\3497673755\\1.6\\Defs\\PawnKindDef_Ratkin\\PawnKinds_Player.xml",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\3497673755\\1.6\\Defs\\PawnKindDef_Ratkin\\PawnKinds_Player.xml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T10:04:52.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KiiroThoughts_MemorySocial.xml",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\2988200143\\1.6\\Defs\\ThoughtDefs\\KiiroThoughts_MemorySocial.xml",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\294100\\2988200143\\1.6\\Defs\\ThoughtDefs\\KiiroThoughts_MemorySocial.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T08:31:17.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Interactions_KiiroCuddle.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\Defs\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\Defs\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAowIAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T08:26:38.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "About.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\About\\About.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\About\\About.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\About\\About.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\About\\About.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T08:04:36.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Thoughts_MiliraKiiroCuddle.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\ThougutDefs\\Thoughts_MiliraKiiroCuddle.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\Defs\\ThougutDefs\\Thoughts_MiliraKiiroCuddle.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Defs\\ThougutDefs\\Thoughts_MiliraKiiroCuddle.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\Defs\\ThougutDefs\\Thoughts_MiliraKiiroCuddle.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T07:25:51.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Interactions_KiiroCuddle.xml",
+              "DocumentMoniker": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Languages\\English\\DefInjected\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "RelativeDocumentMoniker": "MiliraKiiroCuddle\\Languages\\English\\DefInjected\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "ToolTip": "D:\\@WORKSPACE\\RimWorld\\MiliraKiiroCuddle\\MiliraKiiroCuddle\\Languages\\English\\DefInjected\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "RelativeToolTip": "MiliraKiiroCuddle\\Languages\\English\\DefInjected\\InteractionDefs\\Interactions_KiiroCuddle.xml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-02-10T07:24:43.316Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
